@@ -11,40 +11,7 @@
     "level": 6,
     "quizzes_solved": 4
   },
-  "daily_logs": [
-    {
-      "name": "🌯 Homemade Beef & Cheddar Burrito (1 piece / 1-8 batch)",
-      "portion": "1.0 τεμάχιο/α",
-      "cal": 756.0,
-      "p": 43.9,
-      "c": 59.3,
-      "f": 36.7
-    },
-    {
-      "name": "Πρωτεϊνη λεμονι",
-      "portion": "1.0 τεμάχιο/α",
-      "cal": 90.0,
-      "p": 20.0,
-      "c": 2.3,
-      "f": 0.0
-    },
-    {
-      "name": "Protein puting",
-      "portion": "1.0 τεμάχιο/α",
-      "cal": 161.0,
-      "p": 20.0,
-      "c": 13.4,
-      "f": 3.0
-    },
-    {
-      "name": "🍳 Baked Tesco Country Potatoes, Basted Pork, Cheddar & Eggs (1 portion / 1-2 tray)",
-      "portion": "1.0 τεμάχιο/α",
-      "cal": 838.0,
-      "p": 54.5,
-      "c": 43.6,
-      "f": 48.0
-    }
-  ],
+  "daily_logs": [],
   "weight_log": [
     {
       "date": "31/10/2026",
