@@ -168,10 +168,10 @@
       },
       {
         "ex": "Cable Face Pulls",
-        "s": 5,
-        "w": 12.5,
-        "r": 12,
-        "rir": 3
+        "s": 3,
+        "w": 15.0,
+        "r": 10,
+        "rir": 2
       },
       {
         "ex": "Hanging Leg Raises",
