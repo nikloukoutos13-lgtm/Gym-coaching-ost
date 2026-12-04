@@ -195,23 +195,23 @@
       {
         "ex": "Leg Press",
         "s": 3,
-        "w": 105.0,
+        "w": 155.0,
         "r": 12,
         "rir": 2
       },
       {
         "ex": "Leg Extension Machine",
         "s": 3,
-        "w": 47.0,
+        "w": 53.0,
         "r": 12,
-        "rir": 1
+        "rir": 2
       },
       {
         "ex": "Seated Leg Curl Machine",
         "s": 4,
         "w": 53.0,
-        "r": 10,
-        "rir": 1
+        "r": 12,
+        "rir": 2
       },
       {
         "ex": "Single-Arm DB Row",
@@ -223,16 +223,16 @@
       {
         "ex": "Lateral Raises (Dumbbells)",
         "s": 3,
-        "w": 6.0,
-        "r": 12,
+        "w": 7.0,
+        "r": 8,
         "rir": 2
       },
       {
         "ex": "Preacher Curl Machine",
         "s": 2,
         "w": 25.0,
-        "r": 10,
-        "rir": 2
+        "r": 12,
+        "rir": 3
       },
       {
         "ex": "Hammer Curls (Dumbbells)",
