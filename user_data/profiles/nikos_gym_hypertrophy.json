@@ -7,7 +7,7 @@
     "activity_level": 1.55,
     "goal": "Bulking",
     "training_age": "Αρχάριος (0-1 έτος)",
-    "xp": 9395,
+    "xp": 10470,
     "level": 7,
     "quizzes_solved": 5
   },
@@ -260,7 +260,7 @@
     "Κυριακή": []
   },
   "prs": {
-    "Leg Press": 205.2,
+    "Leg Press": 219.3,
     "Flat Dumbbell Chest Press": 53.3,
     "Chest-Supported DB Row (30°)": 49.5,
     "Triceps Rope Pushdown": 24.8,
@@ -270,9 +270,9 @@
     "Dumbbell Shoulder Press": 40.0,
     "Cable Lateral Raises (Τροχαλία)": 7.1,
     "Cable Face Pulls": 29.7,
-    "Cable row crunches": 46.7,
+    "Cable row crunches": 49.5,
     "Leg Extension Machine": 81.3,
-    "Seated Leg Curl Machine": 70.7,
+    "Seated Leg Curl Machine": 75.0,
     "Seated Cable Row (Κωπηλατική Τροχαλία)": 46.7,
     "Lateral Raises (Αλτήρες)": 17.0,
     "Cable Bicep Curls": 20.0,
@@ -287,9 +287,9 @@
     "Chin-ups (Υπτιάστιες Έλξεις)": 86.1,
     "Cable Chest Flyes": 13.3,
     "Cable Lateral Raises": 7.1,
-    "Single-Arm DB Row": 42.7,
-    "Preacher Curl Machine": 33.3,
-    "Hammer Curls (Dumbbells)": 21.3
+    "Single-Arm DB Row": 49.5,
+    "Preacher Curl Machine": 35.4,
+    "Hammer Curls (Dumbbells)": 22.1
   },
   "achievements": [
     "🏆 First Blood (Πρώτο PR)",
@@ -1850,6 +1850,184 @@
           ],
           "total_reps_or_min": 12,
           "type": "bodyweight",
+          "muscle": "Abs",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        }
+      }
+    },
+    {
+      "date": "04/12/2026 18:43",
+      "day": "Παρασκευή",
+      "tonnage": 14391.0,
+      "cardio_cal": 386.7,
+      "exercises": {
+        "Stationary Bike (Ποδήλατο)": {
+          "sets": 1,
+          "max_1rm": 0,
+          "max_weight": 6.0,
+          "rirs": [
+            0
+          ],
+          "total_reps_or_min": 5.0,
+          "type": "cardio",
+          "muscle": "Cardio",
+          "cal": 386.7,
+          "avg_hr": 160,
+          "res_level": 4,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Leg Press": {
+          "sets": 3,
+          "max_1rm": 219.3,
+          "max_weight": 155.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Quads",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Leg Extension Machine": {
+          "sets": 3,
+          "max_1rm": 75.0,
+          "max_weight": 53.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Quads",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Seated Leg Curl Machine": {
+          "sets": 4,
+          "max_1rm": 75.0,
+          "max_weight": 53.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Hamstrings",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Single-Arm DB Row": {
+          "sets": 3,
+          "max_1rm": 49.5,
+          "max_weight": 17.5,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Lats",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Lateral Raises (Dumbbells)": {
+          "sets": 3,
+          "max_1rm": 17.7,
+          "max_weight": 7.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 8,
+          "type": "weight",
+          "muscle": "Side Delts",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Preacher Curl Machine": {
+          "sets": 2,
+          "max_1rm": 35.4,
+          "max_weight": 25.0,
+          "rirs": [
+            3
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Biceps",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Hammer Curls (Dumbbells)": {
+          "sets": 3,
+          "max_1rm": 22.1,
+          "max_weight": 8.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 11,
+          "type": "weight",
+          "muscle": "Biceps",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Overhead Cable Triceps Extension": {
+          "sets": 3,
+          "max_1rm": 16.7,
+          "max_weight": 12.5,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 10,
+          "type": "weight",
+          "muscle": "Triceps",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Cable row crunches": {
+          "sets": 3,
+          "max_1rm": 49.5,
+          "max_weight": 35.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
           "muscle": "Abs",
           "cal": 0,
           "avg_hr": null,
