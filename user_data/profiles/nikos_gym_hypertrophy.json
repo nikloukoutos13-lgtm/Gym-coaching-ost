@@ -7,7 +7,7 @@
     "activity_level": 1.55,
     "goal": "Bulking",
     "training_age": "Αρχάριος (0-1 έτος)",
-    "xp": 10520,
+    "xp": 10680,
     "level": 7,
     "quizzes_solved": 7
   },
@@ -2029,6 +2029,184 @@
           "total_reps_or_min": 12,
           "type": "weight",
           "muscle": "Abs",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        }
+      }
+    },
+    {
+      "date": "07/12/2026 13:24",
+      "day": "Δευτέρα",
+      "tonnage": 12618.0,
+      "cardio_cal": 164.6,
+      "exercises": {
+        "Stationary Bike (Ποδήλατο)": {
+          "sets": 1,
+          "max_1rm": 0,
+          "max_weight": 2.5,
+          "rirs": [
+            0
+          ],
+          "total_reps_or_min": 5.0,
+          "type": "cardio",
+          "muscle": "Cardio",
+          "cal": 164.6,
+          "avg_hr": 160,
+          "res_level": 7,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Bulgarian Split Squat": {
+          "sets": 3,
+          "max_1rm": 42.4,
+          "max_weight": 15.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Quads",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Flat Dumbbell Chest Press": {
+          "sets": 3,
+          "max_1rm": 53.3,
+          "max_weight": 20.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 10,
+          "type": "weight",
+          "muscle": "Chest",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Single-Arm Cable Lat Pulldown": {
+          "sets": 3,
+          "max_1rm": 18.4,
+          "max_weight": 13.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Lats",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Chest-Supported DB Row (30°)": {
+          "sets": 4,
+          "max_1rm": 49.5,
+          "max_weight": 17.5,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Upper Back",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Roman Chair Hyperextensions": {
+          "sets": 3,
+          "max_1rm": 102.6,
+          "max_weight": 0.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "bodyweight",
+          "muscle": "Lower Back",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Dumbbell Shrugs": {
+          "sets": 3,
+          "max_1rm": 35.4,
+          "max_weight": 12.5,
+          "rirs": [
+            4
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Traps",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Standing Calf Raises": {
+          "sets": 3,
+          "max_1rm": 162.7,
+          "max_weight": 115.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Calves",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Triceps Rope Pushdown": {
+          "sets": 3,
+          "max_1rm": 21.2,
+          "max_weight": 15.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Triceps",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Plank": {
+          "sets": 2,
+          "max_1rm": 0,
+          "max_weight": 0.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 60,
+          "type": "bodyweight_time",
+          "muscle": "Core",
           "cal": 0,
           "avg_hr": null,
           "res_level": null,
