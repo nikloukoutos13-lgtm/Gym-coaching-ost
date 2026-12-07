@@ -86,7 +86,7 @@
       },
       {
         "ex": "Dumbbell Shrugs",
-        "s": 4,
+        "s": 3,
         "w": 12.5,
         "r": 12,
         "rir": 4
@@ -94,14 +94,14 @@
       {
         "ex": "Standing Calf Raises",
         "s": 3,
-        "w": 95.0,
+        "w": 115.0,
         "r": 12,
         "rir": 2
       },
       {
         "ex": "Triceps Rope Pushdown",
         "s": 3,
-        "w": 12.5,
+        "w": 15.0,
         "r": 12,
         "rir": 2
       },
