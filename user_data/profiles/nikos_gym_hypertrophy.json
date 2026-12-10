@@ -7,7 +7,7 @@
     "activity_level": 1.55,
     "goal": "Bulking",
     "training_age": "Αρχάριος (0-1 έτος)",
-    "xp": 10705,
+    "xp": 10860,
     "level": 7,
     "quizzes_solved": 8
   },
@@ -2207,6 +2207,167 @@
           "total_reps_or_min": 60,
           "type": "bodyweight_time",
           "muscle": "Core",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        }
+      }
+    },
+    {
+      "date": "10/12/2026 23:04",
+      "day": "Τετάρτη",
+      "tonnage": 6301.5,
+      "cardio_cal": 767.3,
+      "exercises": {
+        "Treadmill (Διάδρομος)": {
+          "sets": 1,
+          "max_1rm": 0,
+          "max_weight": 12.0,
+          "rirs": [
+            0
+          ],
+          "total_reps_or_min": 5.0,
+          "type": "cardio",
+          "muscle": "Cardio",
+          "cal": 767.3,
+          "avg_hr": 145,
+          "res_level": null,
+          "incline": 1.0,
+          "watts": null,
+          "elev_m": null
+        },
+        "Barbell Hip Thrust": {
+          "sets": 3,
+          "max_1rm": 84.9,
+          "max_weight": 60.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Glutes",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Chin-ups (Υπτιάστιες Έλξεις)": {
+          "sets": 3,
+          "max_1rm": 84.6,
+          "max_weight": 0.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 5,
+          "type": "bodyweight",
+          "muscle": "Lats",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Incline DB Bench Press": {
+          "sets": 3,
+          "max_1rm": 53.3,
+          "max_weight": 20.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 10,
+          "type": "weight",
+          "muscle": "Upper Chest",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Cable Chest Flyes": {
+          "sets": 3,
+          "max_1rm": 12.7,
+          "max_weight": 9.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Chest",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Dumbbell Shoulder Press": {
+          "sets": 3,
+          "max_1rm": 40.0,
+          "max_weight": 15.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 10,
+          "type": "weight",
+          "muscle": "Shoulders",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Cable Lateral Raises": {
+          "sets": 3,
+          "max_1rm": 7.1,
+          "max_weight": 5.0,
+          "rirs": [
+            1
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Side Delts",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Cable Face Pulls": {
+          "sets": 3,
+          "max_1rm": 20.0,
+          "max_weight": 15.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 10,
+          "type": "weight",
+          "muscle": "Rear Delts",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Hanging Leg Raises": {
+          "sets": 2,
+          "max_1rm": 0,
+          "max_weight": 0.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "bodyweight",
+          "muscle": "Abs",
           "cal": 0,
           "avg_hr": null,
           "res_level": null,
