@@ -42,6 +42,16 @@
         "rir": 2
       },
       {
+        "ex": "Stationary Bike (Ποδήλατο)",
+        "s": 1,
+        "w": 1.0,
+        "r": 6.0,
+        "rir": 2,
+        "watts": 200,
+        "hr": 145,
+        "res_level": 5
+      },
+      {
         "ex": "Barbell Back Squat",
         "s": 3,
         "w": 20.0,
