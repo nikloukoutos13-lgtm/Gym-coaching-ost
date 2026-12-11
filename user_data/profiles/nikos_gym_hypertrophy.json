@@ -230,9 +230,9 @@
       {
         "ex": "Preacher Curl Machine",
         "s": 2,
-        "w": 25.0,
-        "r": 12,
-        "rir": 3
+        "w": 32.0,
+        "r": 8,
+        "rir": 1
       },
       {
         "ex": "Hammer Curls (Dumbbells)",
@@ -245,7 +245,7 @@
         "ex": "Overhead Cable Triceps Extension",
         "s": 3,
         "w": 12.5,
-        "r": 10,
+        "r": 12,
         "rir": 2
       },
       {
