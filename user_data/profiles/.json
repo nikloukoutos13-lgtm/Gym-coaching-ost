@@ -7,8 +7,8 @@
     "activity_level": 1.55,
     "goal": "Cutting",
     "training_age": "Αρχάριος (0-1 έτος)",
-    "xp": 30,
-    "level": 1
+    "xp": 615,
+    "level": 2
   },
   "daily_logs": [],
   "weight_log": [
@@ -52,18 +52,100 @@
         "res_level": 5
       },
       {
-        "ex": "Barbell Back Squat",
+        "ex": "Leg Press",
         "s": 3,
-        "w": 20.0,
-        "r": 12,
+        "w": 40.0,
+        "r": 11,
         "rir": 2
       }
     ],
     "Σάββατο": [],
     "Κυριακή": []
   },
-  "prs": {},
-  "achievements": [],
-  "history": [],
+  "prs": {
+    "Machine Chest Press": 29.7,
+    "Leg Press": 55.3
+  },
+  "achievements": [
+    "🏆 First Blood (Πρώτο PR)"
+  ],
+  "history": [
+    {
+      "date": "11/12/2026 11:04",
+      "day": "Παρασκευή",
+      "tonnage": 2076.0,
+      "cardio_cal": 76.4,
+      "exercises": {
+        "Machine Chest Press": {
+          "sets": 3,
+          "max_1rm": 29.7,
+          "max_weight": 21.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 12,
+          "type": "weight",
+          "muscle": "Chest",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Crunches": {
+          "sets": 3,
+          "max_1rm": 0,
+          "max_weight": 0.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 10,
+          "type": "bodyweight",
+          "muscle": "Abs",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        },
+        "Stationary Bike (Ποδήλατο)": {
+          "sets": 1,
+          "max_1rm": 0,
+          "max_weight": 1.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 6.0,
+          "type": "cardio",
+          "muscle": "Cardio",
+          "cal": 76.4,
+          "avg_hr": 145,
+          "res_level": 5,
+          "incline": null,
+          "watts": 200,
+          "elev_m": null
+        },
+        "Leg Press": {
+          "sets": 3,
+          "max_1rm": 55.3,
+          "max_weight": 40.0,
+          "rirs": [
+            2
+          ],
+          "total_reps_or_min": 11,
+          "type": "weight",
+          "muscle": "Quads",
+          "cal": 0,
+          "avg_hr": null,
+          "res_level": null,
+          "incline": null,
+          "watts": null,
+          "elev_m": null
+        }
+      }
+    }
+  ],
   "profile_name": "Κατερίνα"
 }
