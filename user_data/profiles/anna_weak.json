@@ -2,12 +2,12 @@
   "profile": {
     "gender": "Female",
     "age": 25,
-    "weight_kg": 52.0,
+    "weight_kg": 52.6,
     "height_cm": 165.0,
     "activity_level": 1.55,
     "goal": "Cutting",
     "training_age": "Novice (0-1 yr)",
-    "xp": 1400,
+    "xp": 1415,
     "level": 2
   },
   "daily_logs": [],
@@ -15,6 +15,10 @@
     {
       "date": "06/11/2026",
       "weight": 72.0
+    },
+    {
+      "date": "15/12/2026",
+      "weight": 52.6
     }
   ],
   "templates": {
@@ -23,9 +27,10 @@
         "ex": "Stationary Bike (Ποδήλατο)",
         "s": 1,
         "w": 6.0,
-        "r": 5,
+        "r": 5.0,
         "rir": 0,
-        "hr": 145
+        "hr": 145,
+        "res_level": 4
       },
       {
         "ex": "Leg Press",
@@ -56,7 +61,7 @@
         "rir": 2
       },
       {
-        "ex": "Roman Chair Hyperextensions (Ρωμαϊκή Έδρα)",
+        "ex": "Ab Wheel Rollout",
         "s": 3,
         "w": 0.0,
         "r": 12,
