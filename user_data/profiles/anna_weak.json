@@ -48,32 +48,18 @@
         "rir": 2
       },
       {
+        "ex": "Pull-ups (Έλξεις στο Ζυγό)",
+        "s": 1,
+        "w": 0.0,
+        "r": 8,
+        "rir": 2
+      },
+      {
         "ex": "Chest-Supported DB Row (30°)",
         "s": 3,
         "w": 10.0,
         "r": 12,
         "rir": 2
-      },
-      {
-        "ex": "Ab Wheel Rollout",
-        "s": 3,
-        "w": 0.0,
-        "r": 12,
-        "rir": 2
-      },
-      {
-        "ex": "Triceps Rope Pushdown",
-        "s": 3,
-        "w": 15.0,
-        "r": 12,
-        "rir": 2
-      },
-      {
-        "ex": "Crunches",
-        "s": 2,
-        "w": 0.0,
-        "r": 20,
-        "rir": 1
       }
     ],
     "Τρίτη": [],
