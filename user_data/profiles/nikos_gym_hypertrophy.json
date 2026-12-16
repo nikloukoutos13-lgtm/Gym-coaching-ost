@@ -145,9 +145,9 @@
       {
         "ex": "Incline DB Bench Press",
         "s": 3,
-        "w": 20.0,
-        "r": 10,
-        "rir": 2
+        "w": 22.5,
+        "r": 6,
+        "rir": 1
       },
       {
         "ex": "Cable Chest Flyes",
